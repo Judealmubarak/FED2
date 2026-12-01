@@ -260,4 +260,8 @@ Shopping cart
 Delete tag
 
   13. https://www.w3schools.com/tags/tryit.asp?filename=tryhtml_del
+
+Menu
+
+  14. https://codepen.io/shooft/pen/myepoJo
 </details>
