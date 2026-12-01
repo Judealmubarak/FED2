@@ -230,8 +230,11 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   Nb. ChatGpT en andere AI horen er ook bij.
   Nb. Vermeld de bronnen ook in je code.
 
-  1. bron 1
-  2. bron 2
-  3. ...
+  1. https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/search
+  2. https://www.w3schools.com/howto/howto_css_searchbar.asp
+  3. https://www.w3schools.com/tags/tag_search.asp
+  4. https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Overflow/Carousels
+  5. https://www.w3schools.com/bootstrap/bootstrap_carousel.asp
+  6. https://ics.media/en/entry/250516/
 
 </details>
