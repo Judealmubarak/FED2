@@ -229,12 +229,17 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   Nb. Wees specifiek ('css-tricks' als bron is bijv. niet specifiek genoeg). 
   Nb. ChatGpT en andere AI horen er ook bij.
   Nb. Vermeld de bronnen ook in je code.
-
+  
+Search bar
   1. https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/search
   2. https://www.w3schools.com/howto/howto_css_searchbar.asp
   3. https://www.w3schools.com/tags/tag_search.asp
-  4. https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Overflow/Carousels
-  5. https://www.w3schools.com/bootstrap/bootstrap_carousel.asp
-  6. https://ics.media/en/entry/250516/
+Caroussel
+  5. https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Overflow/Carousels
+  6. https://www.w3schools.com/bootstrap/bootstrap_carousel.asp
+  7. https://ics.media/en/entry/250516/
+Quantity selector
+  9. https://projectai.in/projects/bd9310c8-35b1-4a3d-8897-6da1b8489550/tasks/4754685b-0da9-466c-a9be-4d94215ad3b1
+  10. https://www.cssscript.com/number-spinner-quantity-input/
 
 </details>
