@@ -250,5 +250,6 @@ Quantity selector
   Collapsible
 
   9. https://www.w3schools.com/howto/howto_js_collapsible.asp
+  10. https://inclusive-components.design/collapsible-sections/
 
 </details>
