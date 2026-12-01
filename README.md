@@ -247,4 +247,8 @@ Quantity selector
   7. https://projectai.in/projects/bd9310c8-35b1-4a3d-8897-6da1b8489550/tasks/4754685b-0da9-466c-a9be-4d94215ad3b1
   8. https://www.cssscript.com/number-spinner-quantity-input/
 
+  Collapsible
+
+  9. https://www.w3schools.com/howto/howto_js_collapsible.asp
+
 </details>
