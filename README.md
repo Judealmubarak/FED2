@@ -22,7 +22,7 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   Blauw
 
   #### Je focus:
-  Responsive
+ Twijfel nog
  
 </details>
 
@@ -68,19 +68,19 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
 <details>
   <summary>uitwerken na afloop 3<sup>e</sup> werkgroep</summary>
 
-  ### de hele home pagina: 
+  ### De hele home pagina: 
   <img src="readme-images/homebrdwn.png" width="375px" alt="breakdown van de hele home pagina">
   
-  ### de hele product pagina: 
+  ### De hele product pagina: 
   <img src="readme-images/productbrdwn.png" width="375px" alt="breakdown van de hele product pagina">
 
-  ### menu: 
+  ### Menu: 
   <img src="readme-images/menubrdwn.png" width="375px" alt="breakdown van het menu">
 
-  ### details: 
+  ### Details: 
   <img src="readme-images/detailsbrdwn.png" width="375px" alt="breakdown van de hele product pagina">
 
-  ### zoekbalk: 
+  ### Zoekbalk: 
   <img src="readme-images/zbbrdwn.png" width="375px" alt="breakdown van de hele product pagina">
 
 
